@@ -2,5 +2,5 @@ Simple script, that updates yay-packages only after some defined period of time,
 The default value is `MIN_AGE_DAYS=5`.
 # Usage 
 ```
-sudo pacman -Syu && repos/safe_yay_updater/update_yay_safe.sh
+sudo pacman -Syu && ./update_yay_safe.sh
 ```
